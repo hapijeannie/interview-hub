@@ -13,7 +13,7 @@
 1. 复制根目录 `_template.md` 到对应方向目录下，文件名用 kebab-case 描述知识点（如 `event-loop.md`）
 2. 填写 frontmatter：`title`、`tags`、`difficulty`、`updated`
 3. 按 `## 问题` / `## 回答` / `## 深入追问` / `## 参考` 结构写内容
-4. 在 `docs/.vitepress/config.ts` 对应方向的 `sidebar` 数组里加一条 `{ text: '标题', link: '/方向/文件名' }`
+4. 在 `docs/.vitepress/config.ts` 对应方向的 `sidebar` 数组里加一条 `{ text: '标题', link: '/方向/文件名' }`（`link` 不带 `.md` 后缀）
 5. 在该方向的 `index.md` 里加一条链接
 6. 本地跑 `pnpm docs:dev` 确认页面正常渲染，`pnpm docs:build` 确认没有死链接报错
 

@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  lang: 'zh-CN',
   title: '前端面试题库',
   description: '个人前端面试复习题库：JS/CSS/浏览器网络/Vue/Node/性能优化/工程化/AI 与前端',
   base: '/interview-hub/',
