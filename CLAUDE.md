@@ -8,6 +8,11 @@
 - 目录下按知识点分文件，不是每题一个文件，也不是整个方向堆一个文件。例如 `vue/reactivity.md` 汇总响应式原理相关的一组问答
 - 每个方向目录下有一个 `index.md` 作为该方向的概览页
 
+## 图片资源
+
+- 只给某一道题用的图（截图、示意图）：放在该 md 文件同级的 `images/` 子目录，相对路径引用，如 `docs/vue/images/reactivity-diagram.png` 配 `![说明](./images/reactivity-diagram.png)`
+- 跨页面复用的图（logo、favicon 等全站通用资源）：放在 `docs/public/`，绝对路径引用，如 `docs/public/logo.png` 配 `![](/logo.png)`，VitePress 会自动处理和 `base` 的路径拼接
+
 ## 新增题目步骤
 
 1. 复制根目录 `_template.md` 到对应方向目录下，文件名用 kebab-case 描述知识点（如 `event-loop.md`）
