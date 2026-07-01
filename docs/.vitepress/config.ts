@@ -27,7 +27,13 @@ export default defineConfig({
         { text: '浏览器与网络', items: [{ text: '概览', link: '/browser-network/' }] }
       ],
       '/vue/': [
-        { text: 'Vue', items: [{ text: '概览', link: '/vue/' }] }
+        {
+          text: 'Vue',
+          items: [
+            { text: '概览', link: '/vue/' },
+            { text: 'Vue 响应式原理', link: '/vue/reactivity' }
+          ]
+        }
       ],
       '/node/': [
         { text: 'Node.js', items: [{ text: '概览', link: '/node/' }] }
